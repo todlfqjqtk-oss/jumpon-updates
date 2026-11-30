@@ -2,14 +2,14 @@
   "payload": {
     "schema": 1,
     "app_id": "jumpon-customer",
-    "version": "1.1.8",
-    "sequence": 1794305787,
-    "url": "https://github.com/todlfqjqtk-oss/jumpon-updates/releases/download/v1.1.8/JumpON-Setup-1.1.8.exe",
-    "sha256": "1e8178b1b11ad8c79bb7f2528c4d15594d99053d22a467748ba10deb382afe90",
-    "size": 68024597,
-    "published_at": 1794305787,
-    "expires_at": 1825928187,
-    "notes": "나비야넷 연달아 점프할 때 로그인 실패 수정"
+    "version": "1.1.9",
+    "sequence": 1796009461,
+    "url": "https://github.com/todlfqjqtk-oss/jumpon-updates/releases/download/v1.1.9/JumpON-Setup-1.1.9.exe",
+    "sha256": "c3fd681f537601391d9ee59b5155654ddd64077f1e2a9819504bcb0bc9cb5e37",
+    "size": 68023249,
+    "published_at": 1796009461,
+    "expires_at": 1827631861,
+    "notes": "오피가이드 페이지가 늦게 열릴 때 한 번 더 시도"
   },
-  "signature": "p++gPia15es2VXFzz8TpX5iEr9flkR6me7jq1wh6RFuHXdtW/KQY7oIsOtFMRhhi6S6hsr6rWie4yY0p0uokDw=="
+  "signature": "BIFNSwwhVdh0J7B2BlSq0/qiAc603U+V8uWxzQZsFw6QYWiC0MYOFbt7yWhLWZFx4dy9O4v3puoKOkYCVedSAg=="
 }
