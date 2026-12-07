@@ -2,14 +2,14 @@
   "payload": {
     "schema": 1,
     "app_id": "jumpon-customer",
-    "version": "1.1.10",
-    "sequence": 1796645523,
-    "url": "https://github.com/todlfqjqtk-oss/jumpon-updates/releases/download/v1.1.10/JumpON-Setup-1.1.10.exe",
-    "sha256": "7de452150cca33afcf012679b4880ab32a61d031f0042318e929609d6e112a14",
-    "size": 68031022,
-    "published_at": 1796645523,
-    "expires_at": 1828267923,
-    "notes": "나비야넷 광고 하나가 빠져도 남은 광고는 계속 점프"
+    "version": "1.1.11",
+    "sequence": 1796652194,
+    "url": "https://github.com/todlfqjqtk-oss/jumpon-updates/releases/download/v1.1.11/JumpON-Setup-1.1.11.exe",
+    "sha256": "70fee03531153c91650fbdf79c3a2dcaf134a6454d5af74e67b6b9a374aefa17",
+    "size": 68032723,
+    "published_at": 1796652194,
+    "expires_at": 1828274594,
+    "notes": "나비야넷 광고가 빠지거나 새로 생겨도 자동으로 점프"
   },
-  "signature": "k8QH55dUkoURHJ5C/A8azxFCMJ4gib9XIZe8YOzjPuVNOvzDE+2czSxxPQWpN/9LfdNhmjBpRllTgw6qkkPJDw=="
+  "signature": "JeFY9W5ABJH86Mmt08u+wf2ZY1vfrJFpjQ5wBmt8YvM+7rKsU2nkOVeGkBRy9p+cDFGhk5p/2G7oqU8UPf8hBA=="
 }
