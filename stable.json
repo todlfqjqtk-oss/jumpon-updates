@@ -2,14 +2,14 @@
   "payload": {
     "schema": 1,
     "app_id": "jumpon-customer",
-    "version": "1.1.11",
-    "sequence": 1796652194,
-    "url": "https://github.com/todlfqjqtk-oss/jumpon-updates/releases/download/v1.1.11/JumpON-Setup-1.1.11.exe",
-    "sha256": "70fee03531153c91650fbdf79c3a2dcaf134a6454d5af74e67b6b9a374aefa17",
-    "size": 68032723,
-    "published_at": 1796652194,
-    "expires_at": 1828274594,
-    "notes": "나비야넷 광고가 빠지거나 새로 생겨도 자동으로 점프"
+    "version": "1.1.12",
+    "sequence": 1797342867,
+    "url": "https://github.com/todlfqjqtk-oss/jumpon-updates/releases/download/v1.1.12/JumpON-Setup-1.1.12.exe",
+    "sha256": "53f905a4f9a0359e45ebbf13cf266e64cfaa32872eef72556b9abe32167337f1",
+    "size": 68041291,
+    "published_at": 1797342867,
+    "expires_at": 1828965267,
+    "notes": "점프 직후 사이트가 횟수를 채워도 멈추지 않고 다음 예약에 이어서 점프 · 정말 멈추면 화면 위와 윈도우 알림으로 바로 알림"
   },
-  "signature": "JeFY9W5ABJH86Mmt08u+wf2ZY1vfrJFpjQ5wBmt8YvM+7rKsU2nkOVeGkBRy9p+cDFGhk5p/2G7oqU8UPf8hBA=="
+  "signature": "Bjnq3Mob9oq64OaIh/XjLs/MnW2iu6Vtz/HopOvwlzJfIHkLee09xmSCy80rRF2M8eH5KnmWnQhTYlpRhW21CQ=="
 }
